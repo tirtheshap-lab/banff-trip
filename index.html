@@ -375,8 +375,16 @@ footer { text-align: center; padding: 0 20px 56px; font-family: var(--font-serif
     },
 
     /* ── DAY 5 ── */
-    { num:'5', dn:'dn-r', dt:'dt-r', tag:'Rest', date:'Sat, May 16', name:'Rest Day',
-      rest:true, restNote:'No plans today. Sleep in, explore Calgary, grab a great meal, or simply do nothing. You\'ve put in a lot of trail miles and saddle time — enjoy the break.'
+    { num:'5', dn:'dn-r', dt:'dt-r', tag:'Rest day', date:'Sat, May 16', name:'Rest Day — Visit Munish & Jyoti',
+      items:[
+        { t:'Morning',  d:'Sleep in — no alarms today \uD83D\uDECC' },
+        drive('Calgary Airbnb', "Munish's — 744 South Point Heath SW, Airdrie T4B 5M7", '~35 min'),
+        { t:'Daytime',  d:"Visit Munish \uD83C\uDFE0", n:'744 South Point Heath SW, Airdrie, AB T4B 5M7' },
+        drive("Munish's (Airdrie)", "Jyoti's — 2347 Baywater Crescent SW", '~30 min'),
+        { t:'Later',    d:"Visit Jyoti \uD83C\uDFE0", n:'2347 Baywater Crescent SW, Calgary' },
+        drive("Jyoti's place", 'Calgary Airbnb', '~20 min'),
+        { t:'Night',    d:'Early night — big Icefields day tomorrow \uD83C\uDFD4' }
+      ]
     },
 
     /* ── DAY 6 ── */
@@ -420,13 +428,17 @@ footer { text-align: center; padding: 0 20px 56px; font-family: var(--font-serif
     /* ── DAY 8 ── */
     { num:'8', dn:'dn-f', dt:'dt-f', tag:'Fly home', date:'Tue, May 19', name:'Fly Home to Toronto',
       items:[
-        { t:'By 11 AM',  d:'Airbnb checkout ' + bk('Deadline','w'), n:'Must be out by 11 AM · coordinate with car return timing', hw:true },
-        { t:'7:00 AM',   d:'Depart Airbnb' },
-        drive('Airbnb (5 Hidden Valley Gate NW)', 'YYC Airport — Budget return', '~20–25 min'),
-        { t:'~7:30 AM',  d:'Return Budget Grand Caravan at YYC', n:'Budget opens 7 AM · 2000 Airport Rd NE · unpair Bluetooth devices before returning' },
-        { t:'~8:00 AM',  d:'Check in + security for AC152' },
-        { t:'11:00 AM',  d:'AC152 departs Calgary (YYC)', n:'✈️ ~4 hr flight · arrives Toronto Pearson Terminal 1' },
-        { t:'~5:00 PM',  d:'Arrive Toronto YYZ — welcome home 🏠' }
+        { t:'6:00 AM',  d:'Wake up — last morning in Calgary ☀️' },
+        { t:'6:15 AM',  d:'Quick breakfast before checkout', n:'Tim Hortons at Panorama Hills · 170 Panatella Blvd NW · ~5 min from Airbnb · or pack snacks the night before for the road' },
+        { t:'By 7:00 AM', d:'Airbnb checkout ' + bk('Deadline 11 AM','w'), n:'Must be out by 11 AM but leaving by 7 AM to make the flight comfortably — bags packed the night before', hw:true },
+        drive('Airbnb (5 Hidden Valley Gate NW)', 'YYC Airport — Budget Car Return', '~20–25 min'),
+        { t:'~7:30 AM',  d:'Return Budget Grand Caravan at YYC', n:'Budget Rent A Car · 2000 Airport Road NE, Calgary International Airport · opens 7 AM · unpair all Bluetooth devices before handing over keys · confirmation #42086250CA3' },
+        { t:'~7:45 AM',  d:'Head to check-in — Air Canada Terminal', n:'Calgary International Airport · Air Canada departs from the main terminal · follow signs for departures · allow extra time for bags' },
+        { t:'~8:00 AM',  d:'Check in + bag drop for AC152' },
+        { t:'~8:30 AM',  d:'Clear security + head to gate', n:'YYC security can be busy on Tuesday mornings — give yourself the full 30 min buffer' },
+        { t:'~9:00 AM',  d:'Gate time — grab airport breakfast or coffee', n:'Joey Restaurant airside · various Tim Hortons and grab-and-go options past security' },
+        { t:'11:00 AM',  d:'AC152 departs Calgary (YYC) ✈️', n:'~4 hr flight · arrives Toronto Pearson Terminal 1 · Air Canada' },
+        { t:'~5:00 PM',  d:'Arrive Toronto Pearson — Terminal 1', n:'Baggage claim on arrivals level · welcome home 🏠' }
       ]
     }
   ];
